@@ -29,3 +29,8 @@ Query later with SQL API for audit logs.
 ## Hidden Gem
 
 The dual mirror: same idea, two directions, one durable execution path. Nothing scrapped — refined and parked.
+
+
+## Automatic deploy
+
+Pushes to `main` deploy through GitHub Actions (`.github/workflows/deploy.yml`) using `cloudflare/wrangler-action`. The workflow needs two repository secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. No secrets are stored in this repo.
