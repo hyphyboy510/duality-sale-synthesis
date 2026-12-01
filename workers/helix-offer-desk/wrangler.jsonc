@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "helix-offer-desk",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-25",
+  "workers_dev": false,
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": true } },
+  // Live routes (zone solveriegnhelix.com). Re-create on sovereignhelix.com after the domain move.
+  "routes": [
+    { "pattern": "offer.solveriegnhelix.com/*", "zone_name": "solveriegnhelix.com" },
+    { "pattern": "seat.solveriegnhelix.com/*", "zone_name": "solveriegnhelix.com" },
+    { "pattern": "credits.solveriegnhelix.com/*", "zone_name": "solveriegnhelix.com" },
+    { "pattern": "partners.solveriegnhelix.com/*", "zone_name": "solveriegnhelix.com" },
+    { "pattern": "audit.solveriegnhelix.com/*", "zone_name": "solveriegnhelix.com" },
+    { "pattern": "admin.solveriegnhelix.com/*", "zone_name": "solveriegnhelix.com" },
+    { "pattern": "mimoclaw.solveriegnhelix.com/*", "zone_name": "solveriegnhelix.com" }
+  ]
+}
